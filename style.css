@@ -1,0 +1,22 @@
+#counterlabel{
+    display: block;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 10rem;
+}
+#buttonhandle{
+    text-align: center;
+}
+.buttons{
+    color: black;
+    padding: 10px 20px;
+    margin: 5px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.5rem;
+    background-color: rgb(154, 249, 249);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.buttons:hover{
+    background-color: rgb(119, 202, 202)
+}
